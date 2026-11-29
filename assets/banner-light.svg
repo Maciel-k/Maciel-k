@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Gustavo Maciel — Systems Engineering, ISEP">
+  <rect width="1200" height="300" rx="14" fill="#f6f8fa"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#1f2328">
+    <text x="70" y="128" font-size="84" font-weight="800" textLength="392" lengthAdjust="spacingAndGlyphs">GUSTAVO</text>
+    <text x="70" y="212" font-size="84" font-weight="300" textLength="340" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#1f2328" stroke-width="2">MACIEL</text>
+  </g>
+  <rect x="436" y="178" width="110" height="6" rx="3" fill="#0969da"/>
+  <g font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17">
+    <circle cx="76" cy="253" r="5" fill="#0969da"/>
+    <text x="92" y="259" fill="#1f2328">Systems Engineering · ISEP <tspan fill="#57606a">/  Back-end · Business systems · Management</tspan></text>
+  </g>
+  <!-- original mark: a small system of connected nodes -->
+  <g transform="translate(930 60)" stroke="#424a53" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M40 40 L130 40 L180 120 L90 160 L40 40 M130 40 L90 160 M180 120 L200 40"/>
+    <circle cx="40" cy="40" r="14" fill="#f6f8fa"/>
+    <circle cx="130" cy="40" r="14" fill="#f6f8fa"/>
+    <circle cx="200" cy="40" r="10" fill="#f6f8fa"/>
+    <circle cx="90" cy="160" r="14" fill="#f6f8fa"/>
+    <circle cx="180" cy="120" r="20" fill="#0969da" stroke="#0969da"/>
+  </g>
+</svg>
