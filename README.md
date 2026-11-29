@@ -18,20 +18,14 @@ Before the code, I spent two years in logistics and warehousing at **Sonae** and
 
 | | |
 |---|---|
-| **Languages** | C# / PHP / TypeScript / SQL / C++ (Arduino) |
-| **Back-end** | ASP.NET Core / Entity Framework Core / REST APIs / JWT / layered architecture |
-| **Front-end** | Angular |
-| **Databases** | Azure SQL / MySQL / MongoDB Atlas |
+| **Languages** | C# / PHP / TypeScript / SQL / Python / C++ (Arduino) |
+| **Back-end** | ASP.NET Core / Entity Framework Core / NestJS / REST APIs / JWT / layered architecture |
+| **Front-end** | Angular / Next.js |
+| **Databases** | Azure SQL / PostgreSQL / MySQL / MongoDB Atlas |
 | **Business systems** | SAP / OutSystems ODC (low-code) |
 | **Simulation** | AnyLogic / Pathfinder |
 | **Testing** | Postman (automated collections) / PHPUnit |
-| **Workflow** | Git / GitHub / Scrum |
-
-<br>
-
-### Selected work
-
-<table>
+| **Workflow** | Git / Gi<table>
 <tr>
 <td width="50%" valign="top">
 
@@ -51,15 +45,27 @@ Before the code, I spent two years in logistics and warehousing at **Sonae** and
 <tr>
 <td width="50%" valign="top">
 
-**[GRANITO](https://github.com/Maciel-k/granito)** · business blueprint + online store<br>
-<sub>A fictional gym-equipment company, modelled end to end: business processes in SAP and a working low-code online store, presented to a real company.</sub><br><br>
-`SAP` `OutSystems ODC` `Business processes`
+**[Deloitte × ISEP](https://github.com/Maciel-k/deloitte-group-2)** · warehouse operations dashboard<br>
+<sub>Team project presented to Deloitte. Helps the operations director of a footwear maker choose between relocating warehouse stock and changing picking waves, with ABC classification and KPIs cross-checked in pandas.</sub><br><br>
+`Next.js` `NestJS` `PostgreSQL` `Docker` `pandas`
 
 </td>
 <td width="50%" valign="top">
 
-**[Line-follower robot](https://github.com/Maciel-k/line-follower-robot)** · hardware<br>
-<sub>An Arduino robot that reads the track with sensors and corrects its course in real time. It was my first real feedback loop.</sub><br><br>
+**GRANITO** · business blueprint + online store<br>
+<sub>A fictional gym-equipment company, modelled end to end: business processes in SAP and a working low-code online store, presented to a real company.</sub><br><br>
+`SAP` `OutSystems ODC` `Business processes`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Hardware** · <sub>an Arduino line-follower robot that corrects its course in real time from sensor readings, and an Arduino-controlled balloon drone.</sub> `Arduino` `C++` `Sensors`
+
+</td>
+</tr>
+</table>r>
 `Arduino` `C++` `Sensors`
 
 </td>
@@ -70,5 +76,4 @@ Before the code, I spent two years in logistics and warehousing at **Sonae** and
 
 ### Find me
 
-<!-- Replace the two lines below with your real links -->
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/gustavo-maciel-6473903a4/) · [gustavofmmaciel@gmail.com](mailto:gustavofmmaciel@gmail.com)

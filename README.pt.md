@@ -18,20 +18,14 @@ Antes do código, passei dois anos em logística e armazém na **Sonae** e nos *
 
 | | |
 |---|---|
-| **Linguagens** | C# / PHP / TypeScript / SQL / C++ (Arduino) |
-| **Back-end** | ASP.NET Core / Entity Framework Core / APIs REST / JWT / arquitetura em camadas |
-| **Front-end** | Angular |
-| **Bases de dados** | Azure SQL / MySQL / MongoDB Atlas |
+| **Linguagens** | C# / PHP / TypeScript / SQL / Python / C++ (Arduino) |
+| **Back-end** | ASP.NET Core / Entity Framework Core / NestJS / APIs REST / JWT / arquitetura em camadas |
+| **Front-end** | Angular / Next.js |
+| **Bases de dados** | Azure SQL / PostgreSQL / MySQL / MongoDB Atlas |
 | **Sistemas empresariais** | SAP / OutSystems ODC (low-code) |
 | **Simulação** | AnyLogic / Pathfinder |
 | **Testes** | Postman (coleções automáticas) / PHPUnit |
-| **Forma de trabalho** | Git / GitHub / Scrum |
-
-<br>
-
-### Trabalho em destaque
-
-<table>
+| **Forma de trabalho** | Git / GitHub / <table>
 <tr>
 <td width="50%" valign="top">
 
@@ -51,15 +45,27 @@ Antes do código, passei dois anos em logística e armazém na **Sonae** e nos *
 <tr>
 <td width="50%" valign="top">
 
-**[GRANITO](https://github.com/Maciel-k/granito)** · business blueprint + loja online<br>
-<sub>Uma empresa fictícia de máquinas de ginásio, modelada de ponta a ponta: processos de negócio em SAP e uma loja online low-code funcional, apresentada a uma empresa real.</sub><br><br>
-`SAP` `OutSystems ODC` `Processos de negócio`
+**[Deloitte × ISEP](https://github.com/Maciel-k/deloitte-group-2)** · dashboard de operações de armazém<br>
+<sub>Projeto de equipa apresentado à Deloitte. Ajuda o diretor de operações de um fabricante de calçado a escolher entre reorganizar o armazém e mudar as ondas de picking, com classificação ABC e KPI verificados em pandas.</sub><br><br>
+`Next.js` `NestJS` `PostgreSQL` `Docker` `pandas`
 
 </td>
 <td width="50%" valign="top">
 
-**[Robô seguidor de linha](https://github.com/Maciel-k/line-follower-robot)** · hardware<br>
-<sub>Um robô Arduino que lê a pista com sensores e corrige a trajetória em tempo real. Foi o meu primeiro ciclo de controlo a sério.</sub><br><br>
+**GRANITO** · business blueprint + loja online<br>
+<sub>Uma empresa fictícia de máquinas de ginásio, modelada de ponta a ponta: processos de negócio em SAP e uma loja online low-code funcional, apresentada a uma empresa real.</sub><br><br>
+`SAP` `OutSystems ODC` `Processos de negócio`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Hardware** · <sub>um robô seguidor de linha em Arduino, que corrige a trajetória em tempo real a partir dos sensores, e um drone com balões controlado por Arduino.</sub> `Arduino` `C++` `Sensores`
+
+</td>
+</tr>
+</table>>
 `Arduino` `C++` `Sensores`
 
 </td>
@@ -70,5 +76,4 @@ Antes do código, passei dois anos em logística e armazém na **Sonae** e nos *
 
 ### Onde me encontrar
 
-<!-- Substitui as duas ligações abaixo pelas tuas -->
-[LinkedIn](https://www.linkedin.com/in/O-TEU-PERFIL) · [Email](mailto:O-TEU-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/gustavo-maciel-6473903a4/) · [gustavofmmaciel@gmail.com](mailto:gustavofmmaciel@gmail.com)
